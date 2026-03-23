@@ -1,0 +1,25 @@
+{
+  "name": "no-emojis-cli",
+  "version": "0.1.0",
+  "description": "A command-line tool to remove emojis from files in a repository",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "no-emojis": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "emoji",
+    "remover",
+    "cli",
+    "lint"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nanospinner": "^1.1.0",
+    "picocolors": "^1.1.0"
+  }
+}
